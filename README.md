@@ -12,20 +12,6 @@ THE PY CODE:
 # -*- coding: utf-8 -*-
 
 """
-SAI2 TOOL IMPORT — FULL FIXED GUI WITH ZIP + AUTO RENAME
-====================================================================
-
-Features:
-• Sequentially renames .saitdat files based on NRM folder
-• Manual or AUTO first number from NRM
-• Live AUTO preview
-• Collision detection; skipped files reported
-• Optional deletion of _0.saitgrp
-• ZIP import supported
-• Full operation report every time
-• All settings persisted in ini
-"""
-
 import os
 import shutil
 import zipfile
